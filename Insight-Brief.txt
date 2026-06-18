@@ -1,0 +1,4 @@
+1). Duplicate records were removed from dataset by pyspark.
+2). At all the places missing sales values were replaced with 0.
+3). Revenue was aggregated by region(West).
+4). The pipeline demonstrates data cleaning,transformation,aggregation,Sum,Max,Min and Mean,etc. using Spark DataFrames.
